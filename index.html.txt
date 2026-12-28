@@ -1,0 +1,265 @@
+Act as a professional web developer and UI/UX designer. Create a complete, modern, premium personal game developer website using HTML5, CSS3, and Vanilla JavaScript.
+
+**Website Name:** NAYANAKA GAMES  
+**Developer Name:** NAYANAKA  
+**Tagline:** MY GAMES. MY WORLD.
+
+### 1. Website Purpose
+
+This website is my official personal game development website, where I showcase, publish, and distribute games that I personally develop.
+
+Display only the games that I provide. Do not include fictional games, demo games, sample games, or games created by other developers.
+
+### 2. Website Design
+
+Create a professional futuristic gaming website with:
+
+- Premium black and neon blue color theme.
+- Animated gradient backgrounds.
+- Glassmorphism effects.
+- Animated gaming logo.
+- Floating background particles.
+- Smooth scrolling.
+- Professional hover effects.
+- Animated navigation menu.
+- Custom loading screen.
+- Modern gaming typography.
+- Responsive mobile and desktop layouts.
+- Dark and light mode switch.
+- Lightweight animations optimized for low-end computers.
+
+The website must look unique, professional, and visually impressive.
+
+### 3. Navigation Bar
+
+Include:
+
+- Home
+- My Games
+- Upcoming Games
+- About Developer
+- Contact
+
+Create a responsive mobile navigation menu.
+
+### 4. Homepage
+
+Create a cinematic hero section containing:
+
+- Animated NAYANAKA GAMES title.
+- Tagline: "MY GAMES. MY WORLD."
+- Developer introduction.
+- Explore My Games button.
+- Animated background effects.
+- Latest releases section.
+- Featured games section.
+- Upcoming game announcements.
+- Real game statistics calculated from available game data.
+
+Do not generate fake statistics.
+
+### 5. My Games Section
+
+Display only games that I personally add.
+
+Each game card should include:
+
+- Game cover image.
+- Game title.
+- Game description.
+- Game version.
+- Release date.
+- File size.
+- Supported platform.
+- Game screenshots.
+- Play Online button.
+- Download button.
+- View Details button.
+
+Add search and platform filtering for PC, Android, and Browser games.
+
+If no games have been added, display an attractive animated empty state with the message:
+
+"New Games Coming Soon. Stay Tuned!"
+
+### 6. Game Details
+
+Create a detailed game information page or modal containing:
+
+- Large cover image.
+- Screenshot gallery.
+- Gameplay video or trailer.
+- Full description.
+- Game controls.
+- System requirements.
+- Version information.
+- Update history.
+- Download link.
+- Play Online button.
+- Share button.
+
+### 7. Online Game Player
+
+Support my HTML5, CSS, and JavaScript browser games.
+
+Include:
+
+- Embedded game player.
+- Fullscreen mode.
+- Restart button.
+- Exit button.
+- Game loading animation.
+- Mobile-friendly layout.
+- Sandboxed iframe integration.
+
+Only display the Play Online button when a valid browser game URL is available.
+
+### 8. Game Download System
+
+Support download links for:
+
+- Windows PC games.
+- Android APK games.
+- ZIP game packages.
+- External download links.
+
+Display the file size, version, and supported operating system before downloading.
+
+Do not automatically download files without user interaction.
+
+### 9. Game Management
+
+Create an easy-to-edit game management system.
+
+Use a separate JavaScript file named games.js to store game information.
+
+Allow me to add:
+
+- Game name.
+- Description.
+- Cover image.
+- Screenshots.
+- Platform.
+- Version.
+- File size.
+- Release date.
+- Download URL.
+- Online game URL.
+- Featured status.
+- Published status.
+
+Create an optional admin interface for adding, editing, deleting, publishing, and unpublishing games.
+
+For a frontend-only version, clearly label the admin interface as a local editor and allow exporting and importing game data as JSON.
+
+For a real online owner-only admin dashboard, provide optional Supabase integration with secure authentication and persistent database storage.
+
+Do not use hardcoded admin passwords or pretend that localStorage provides secure authentication.
+
+### 10. About Developer Section
+
+Create a professional developer portfolio section containing:
+
+- Developer name: NAYANAKA.
+- Developer profile image placeholder.
+- Personal introduction.
+- Game development skills.
+- HTML, CSS, and JavaScript skills.
+- My game development projects.
+- Social media links.
+- Developer contact information.
+
+Use editable placeholders instead of inventing personal information.
+
+### 11. Contact Section
+
+Create a modern contact section with:
+
+- Email contact button.
+- WhatsApp link placeholder.
+- YouTube link placeholder.
+- GitHub link placeholder.
+- Social media icons.
+
+If a contact form is included, clearly explain any backend configuration required to send messages.
+
+### 12. Additional Features
+
+Include:
+
+- Sinhala and English language switcher.
+- Custom website favicon.
+- Back-to-top button.
+- Game search system.
+- Game update announcements.
+- Optional advertisement banner spaces.
+- Custom 404 page.
+- SEO metadata.
+- Responsive footer.
+- Copyright notice.
+- Accessible navigation.
+- Reduced-motion support.
+
+Footer text:
+
+"© NAYANAKA GAMES. All Rights Reserved."
+
+"Designed & Developed by NAYANAKA."
+
+### 13. Technical Requirements
+
+Use only:
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+Do not use React, Next.js, Vite, Tailwind CSS, Node.js, npm, or unnecessary frameworks.
+
+The basic website must work by opening index.html directly in a web browser.
+
+It must also support static website hosting.
+
+Use clean, well-organized, commented, and maintainable code.
+
+### 14. Project File Structure
+
+Create the following project structure:
+
+```text
+NAYANAKA-GAMES/
+├── index.html
+├── admin.html
+├── 404.html
+├── css/
+│   └── style.css
+├── js/
+│   ├── script.js
+│   ├── games.js
+│   └── admin.js
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── fonts/
+├── games/
+├── downloads/
+└── README.md
+```
+
+### 15. Final Instructions
+
+- Generate the complete working website.
+- Provide an interactive website preview if supported.
+- Provide all source files in a downloadable ZIP file.
+- Do not include demo or fictional games.
+- Make every available button functional.
+- Do not require npm install.
+- Do not require Node.js.
+- Do not require a terminal to open the basic website.
+- Make the website compatible with Windows 10.
+- Prepare the website for free static hosting using GitHub Pages, Netlify, or Cloudflare Pages.
+- Include beginner-friendly setup instructions in Sinhala.
+- Explain how to add my own games without rebuilding the entire website.
+- Clearly distinguish local features from features requiring an online database.
+
+Create the actual website now, not just an explanation or design concept.
